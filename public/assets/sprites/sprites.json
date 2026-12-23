@@ -1,0 +1,89 @@
+{
+  "frameWidth": 96,
+  "frameHeight": 96,
+  "groundY": 89,
+  "cols": 8,
+  "rows": 9,
+  "animations": {
+    "intro": {
+      "start": 0,
+      "count": 4
+    },
+    "idle": {
+      "start": 4,
+      "count": 4
+    },
+    "walk_forward": {
+      "start": 8,
+      "count": 4
+    },
+    "walk_backward": {
+      "start": 12,
+      "count": 4
+    },
+    "dash": {
+      "start": 16,
+      "count": 3
+    },
+    "jump": {
+      "start": 19,
+      "count": 3
+    },
+    "fall": {
+      "start": 22,
+      "count": 2
+    },
+    "crouch": {
+      "start": 24,
+      "count": 2
+    },
+    "light_attack": {
+      "start": 26,
+      "count": 4
+    },
+    "heavy_attack": {
+      "start": 30,
+      "count": 5
+    },
+    "kick": {
+      "start": 35,
+      "count": 4
+    },
+    "special_attack": {
+      "start": 39,
+      "count": 6
+    },
+    "block": {
+      "start": 45,
+      "count": 2
+    },
+    "dodge": {
+      "start": 47,
+      "count": 3
+    },
+    "hit_reaction": {
+      "start": 50,
+      "count": 3
+    },
+    "knockback": {
+      "start": 53,
+      "count": 3
+    },
+    "knockdown": {
+      "start": 56,
+      "count": 3
+    },
+    "recovery": {
+      "start": 59,
+      "count": 3
+    },
+    "victory": {
+      "start": 62,
+      "count": 4
+    },
+    "defeat": {
+      "start": 66,
+      "count": 2
+    }
+  }
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist-client/
+dist-pages/
+dist-server/
+replays/*.json
+replays/*.json.gz
+!replays/.gitkeep
+*.pid
+*.log
+.DS_Store
+test-results/
+playwright-report/
