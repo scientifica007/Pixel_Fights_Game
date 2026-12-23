@@ -1,0 +1,35 @@
+{
+  "name": "pixel-fights-game",
+  "version": "1.0.0",
+  "description": "PIXEL FIGHTS — Clash of Champions (LAN Edition): Original 2D pixel-art fighting game with authoritative LAN multiplayer, live spectator admin center, and offline-first architecture.",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "dev:client": "vite --port 5173",
+    "dev:server": "tsx server/index.ts",
+    "build:client": "vite build",
+    "build:pages": "VITE_DEPLOY_TARGET=pages vite build --base=/Pixel_Fights_Game/ --outDir=dist-pages",
+    "build:server": "tsc -p tsconfig.server.json",
+    "build": "npm run build:client && npm run build:server",
+    "start": "node dist-server/server/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.server.json --noEmit",
+    "benchmark": "tsx tools/load-benchmark.ts"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/ws": "^8.5.13",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}

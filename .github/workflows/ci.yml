@@ -1,0 +1,38 @@
+name: CI — Typecheck, Test & Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck client, shared, admin, and server
+        run: npm run typecheck
+
+      - name: Build LAN client, admin, and server
+        run: npm run build
+
+      - name: Build Public Web Edition (GitHub Pages)
+        run: npm run build:pages
+
+      - name: Verify Admin Center is excluded from GitHub Pages bundle
+        run: test ! -d dist-pages/admin
+
+      - name: Run automated test suite
+        run: npm test
